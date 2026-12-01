@@ -1,0 +1,9 @@
+[project]
+name = "circuitmind-backend"
+version = "0.1.0"
+description = "CircuitMind AI & LiveLab FastAPI backend and deterministic digital logic simulator"
+requires-python = ">=3.9"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
